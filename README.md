@@ -9,6 +9,7 @@ CraveOwl is restaurant POS and billing software for India. The Windows and Mac a
 - Windows 10 and 11: [CraveOwl-Setup.exe](https://github.com/CraveOwl/desktop/releases/latest/download/CraveOwl-Setup.exe)
 - macOS 11 or newer (Apple chip and Intel): [CraveOwl.dmg](https://github.com/CraveOwl/desktop/releases/latest/download/CraveOwl.dmg)
 - Android 12 or newer tablet, voice kiosk: [CraveOwl-Kiosk.apk](https://github.com/CraveOwl/desktop/releases/download/android-kiosk/CraveOwl-Kiosk.apk) · [SHA-256 checksum](https://github.com/CraveOwl/desktop/releases/download/android-kiosk/CraveOwl-Kiosk.apk.sha256)
+- Android POS billing counter (Android 8 or newer): [Download and setup](https://craveowl.com/download/#android-pos)
 
 ## Install on Windows or Mac
 
