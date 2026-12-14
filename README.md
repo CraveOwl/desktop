@@ -1,6 +1,6 @@
 # CraveOwl for Windows, Mac and Android
 
-CraveOwl is restaurant POS and billing software for India. The Windows and Mac app puts CraveOwl on your billing counter with receipt printers, KOT printers and the cash drawer connected automatically. The Android app is a full-screen voice-ordering kiosk for a tablet.
+CraveOwl is restaurant POS and billing software for India. The Windows and Mac app puts CraveOwl on your billing counter with receipt printers, KOT printers and the cash drawer connected automatically. Android POS is the billing counter app for tablets. A separate Android voice kiosk takes customer orders.
 
 ## Download
 
@@ -16,6 +16,10 @@ CraveOwl is restaurant POS and billing software for India. The Windows and Mac a
 - **Mac:** Open `CraveOwl.dmg` and drag CraveOwl into Applications. If macOS cannot check the app, open **System Settings → Privacy & Security** and click **Open Anyway** next to CraveOwl.
 
 Open CraveOwl and sign in with the same account you use on the website. The app updates itself and asks before restarting, so it never interrupts a bill.
+
+## Install Android POS
+
+Download the signed APK from the [Android POS setup page](https://craveowl.com/download/#android-pos). Open CraveOwl POS, then use **Team → Devices → Billing counter** on another device to claim the pairing code. Staff can then sign in with their PIN and use **Printer settings → Find printers** to set up bill and KOT printers.
 
 ## Install the Android voice kiosk
 
@@ -36,4 +40,4 @@ The kiosk uses on-device speech recognition and downloads its English voice mode
 
 Email hello@craveowl.com with your restaurant name, tablet model, and the step where you need help.
 
-This repository hosts the Windows and Mac installers and the Android kiosk APK. © CraveOwl.
+This repository hosts the Windows and Mac installers and the Android POS and voice kiosk APKs. © CraveOwl.
